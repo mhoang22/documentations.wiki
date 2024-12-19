@@ -23,4 +23,4 @@ pvacsplice (vs pvacseq):
 + requires reference fasta (reference dna fasta, not to be confused with peptide_fasta)
 + requires reference gtf
 + requires regtools tsv (splice variants, splice sites, read counts for splice variants) 
-+ doesnt have 
++ doesnt predict MHC anchor location (since there's no matched WT)
