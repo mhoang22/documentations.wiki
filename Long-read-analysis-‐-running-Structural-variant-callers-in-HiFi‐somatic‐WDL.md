@@ -11,7 +11,8 @@ Github: https://github.com/KolmogorovLab/Severus
 
 
 This workflow https://github.com/PacificBiosciences/HiFi-somatic-WDL/blob/main/hifisomatic.wdl ( https://github.com/PacificBiosciences/HiFi-somatic-WDL/blob/main/tasks/structural_variants.wdl ) requires trf_bed. 
--> I could either create (touch) a blank trf_bed, or modify the workflow to make this input optional. 
+
+=> I could either create (touch) a blank trf_bed, or modify the workflow to make this input optional. 
 
 
 For my purpose, 
