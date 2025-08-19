@@ -41,6 +41,7 @@ Task Severus_sv in structural_variants.wdl input:
       `--between-junction-ins \`
       `--single-bp`
 The workflow HiFi-somatic-WDL requires trf_bed. 
+Note: trf_bed is a file listing variable number of tandem repeats (vntr) of organism of interest. The object is trf_bed since one can run the tool TRF to create this vntr list.
 
 => I could do one of the followings:
 + touch a blank trf_bed
@@ -61,4 +62,5 @@ The output mentioned on github is a repeat table file (html) and an alignment fi
 3. use TRFD public database
 source: https://pmc.ncbi.nlm.nih.gov/articles/PMC1781109/ 
 Problem: link to this public database is broken : https://tandem.bu.edu/cgi-bin/trdb/trdb.exe.
+
 
