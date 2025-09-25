@@ -11,3 +11,8 @@ Tutorial: https://www.youtube.com/watch?v=NV_ca38pgec
 
 
 2. Use non-SMRTlink options
+
+(1) nf-core/isoseq
+Paper: https://pmc.ncbi.nlm.nih.gov/articles/PMC10199315/
+Code: https://nf-co.re/isoseq/2.0.0/
+
