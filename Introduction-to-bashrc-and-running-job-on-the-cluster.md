@@ -9,6 +9,8 @@ How to view .bashrc file
 
 `less ~/.bashrc`
 
+After editing bashrc file, remember to source so the changes can take effect.
+`source ~/.bashrc`
 
 # Prep : Running interactive job on the cluster
 
