@@ -50,6 +50,8 @@ Example of long read bam:
 
 `/storage1/fs1/mgriffit/Active/natera/mouse_t3_model/instrument_data/pacbio/long_read_rna/newrun_ensembl/IsoSeq_New_Reference/outputs/mapped-1.bam`
 
+Note: you can read the bam file using samtools
+
 # Part 2: vcf
 * vcf : variant call format
 * this file holds the variants info (variant coordinate, specific base change, and other info)
