@@ -27,6 +27,7 @@ Command to use today (instead of `cat`):
 Example of fastq file and how to view it
 
 ```zcat /storage1/fs1/mgriffit/Active/natera/mouse_t3_model/instrument_data/illumina/rnaseq/LIB092408_22VJNCLT4_S204_L002_R1_001.fastq.gz|less```
+
 (note the use of zcat and less)
 
 Question: try to replace 'zcat' with 'cat'. Does the command run anymore?
