@@ -5,6 +5,8 @@ Files format we will explore today:
 2. vcf
 3. gtf/gff
 
+***
+
 Command you may have heard of:
 `cat` : print file content to terminal
 (eg. `cat file1.txt`)
